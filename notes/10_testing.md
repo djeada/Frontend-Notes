@@ -316,7 +316,7 @@ Tools below assess *specific properties*, not an overall product-quality score. 
 
 - **HTML and CSS validity:** [W3C HTML Validator](https://validator.w3.org/) and [W3C CSS Validator](https://jigsaw.w3.org/css-validator/).
 - **Broken links:** [Dr. Link Check](https://www.drlinkcheck.com/) and [Check My Links](https://github.com/PageModifiedOfficial/Check-My-Links).
-- **Performance investigation:** [PageSpeed Insights](https://pagespeed.web.dev/), [Yellow Lab Tools](https://yellowlab.tools/), and [Dareboost](https://www.dareboost.com/en). Distinguish lab conditions from actual visitor data.
+- **Performance investigation:** [PageSpeed Insights](https://pagespeed.web.dev/), [Yellow Lab Tools](https://yellowlab.tools/), and [WebPickr TTFB Checker](https://webpickr.com/tools/ttfb-checker/). Distinguish lab conditions from actual visitor data.
 - **Security posture:** [Mozilla Observatory](https://observatory.mozilla.org/) and [Webbkoll](https://webbkoll.dataskydd.net/en). Neither substitutes for threat modeling or server-side authorization tests.
 - **Search visibility:** [Ahrefs free SEO tools](https://ahrefs.com/free-seo-tools). Search optimization is not a substitute for accessibility or usability.
 
